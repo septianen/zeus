@@ -1,0 +1,10 @@
+build/
+.gradle/
+.idea/
+*.iml
+out/
+.kotlin/
+*.md
+.git/
+.github/
+.factory/
